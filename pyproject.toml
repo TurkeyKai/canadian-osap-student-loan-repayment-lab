@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-osap-student-loan-repayment-lab"
+version = "1.0.0"
+description = "Zero-dependency Ontario OSAP & Federal 0% Student Loan Split-Paydown, Interest Tax Credit & TFSA Arbitrage Optimizer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng"}]
+dependencies = []
+
+[project.scripts]
+canadian-osap-student-loan-repayment-lab = "ca_osap_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
